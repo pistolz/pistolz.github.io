@@ -1,6 +1,7 @@
 # app-ads.txt for WhiskerWorks games (9506-6320 Quebec inc.) - pistolz.github.io
 OWNERDOMAIN=pistolz.github.io
 # Unity Ads (from the Unity Monetization dashboard, Organization settings > App-ads.txt)
+playdigo.com, 1965, RESELLER
 adwmg.com, 159512, RESELLER, c9688a22012618e7
 appads.in, 106246, RESELLER
 appnexus.com, 11826, RESELLER, f5ab79cb980f11d1
